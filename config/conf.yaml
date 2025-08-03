@@ -1,0 +1,11 @@
+file:
+  yaml_folder: './config'
+  subtile_folder: 'f:/javx/sub/subx'
+  softlink_folder: 'f:/javx'
+  
+cookie:
+  amazon: 'rxc=ACxZRYXukcgOOs+W0q0;csm-hit=tb:TH1EPT82WH32CVN6X5HC+s-43X2K00XGFFS3PG0205F|1751979048009&t:1751979048009&adb:adblk_yes;session-token="E6//Twlp5dfBvNxwHhCEaEqOcknyxjAsDjjoy+dpANiy9YmMwR0DXNFsDlezR2RxrYnW/siPGElSSV6W0yezqUDXrbxtpZGAnr0thLvVZyrmgiQ5HkxDUjqAOkrRWusWohAmqXx0NocAwP3JqrgA56DH9zWwbI7ZjDqjg1eF8RAv6w/iqnLEZ+kNzCyCaBKLb6uS60kng8oV1bBs8spOUYsOmyPFXLPJTgmqIuHP/WSdTzjGghJbR9ebyp3LQ1laqus0xF0q7fikwz5yX2VyPsIafXyVFtU/ibfDjEJQIf9Zy/6DSb+MF6r461MnBmsXy20Egm0BSv2zqR0xdpOW4kKB8wFSzOR1R1u8OnMY14w=";i18n-prefs=JPY;session-id-time=2082787201l;at-acbjp=Atza|IwEBIFMdxGKzAlpn0MmG-B_DhtEFEO3dQ4WHsGuspCOXUSsl3i56-UMnULz3c6LqO2k5lxJj6Qp4U3qqCr5BCu8awitlSKcO_GQDIFckmZW2P_ajCyBpE8onS3Kg9vG54UNkCcypRNz6cyaMtWK8hcgDcNycqtkGHOM1VjkpZ5_1wIg12lCjBIVQ4hVcvQ7UzBsmb0Vb5dBqca7Q6u0Q_gCoxxs-qj8Rj-cYxwOty1YQV-SBVxDSWpOhT9koljkUYQQ4dLw;lc-acbjp=zh_CN;sess-at-acbjp="Ac9GgqJXAQH20MRwmyirdJc/vtL79MrLHlheNICAIIU=";session-id=355-3772288-5960160;sst-acbjp=Sst1|PQEkciF69N2kSJbMS8eerlXICXoJAmKAW00n7Jr7OQ0AeID-K7agBhfHo67V7tY5jge16TxF4_G8KtPDNnH5TFeajZT-_o-zneO7F8-NgnNOHg1KJ6YACUWC-27_N0-uJVbiaoQyZZmyxsaAhR47N9_7can7OLU2388RIvlVWP0t5yIXoKHig1gU0XPi5yJ3c6q4Iu84CHthzjcZ-XkhFvKpG1LzHKVCRztmPLZJxv1ZaEmpu5FraITnONTH9P3BAf3TbY9E0SMXf-Fgzf1hbpNeIiWfZaS-WlsjNMW3xH1_xxk;ubid-acbjp=358-9277452-6921812'
+
+proxy:
+  host: 'http://127.0.0.1'
+  port: 7897

@@ -1,0 +1,210 @@
+# 所有条目应该如下：
+#   <ID>:
+#     cid: <cid> format // 在线video格式cid
+#     dcid: <dcid> format // DVD格式cid
+#     spec: <spec> format // 这种番号的例外，大部分都应该没有这一项
+# 默认会使用全小写
+
+Default:
+  cid: "{id}00{0padding:3}"
+  dcid: "{id}{0padding:3}"
+
+# 1
+AKDL:
+  cid: "1akdl00{0padding:3}"
+  dcid: "1akdl{0padding:3}"
+
+BOKO:
+  cid: "1boko00{0padding:3}"
+  dcid: "1boko{0padding:3}"
+
+DLDSS:
+  cid: "1dldss00{0padding:3}"
+  dcid: "1dldss{0padding:3}"
+
+FNS:
+  cid: "1fns00{0padding:3}"
+  dcid: "1fns{0padding:3}"
+
+FSDSS:
+  cid: "1fsdss00{0padding:3}"
+  dcid: "1fsdss{0padding:3}"
+
+FSFST:
+  cid: "1fsfst00{0padding:3}"
+  dcid: "1fsfst{0padding:3}"
+
+JOY:
+  cid: "1joy00{0padding:3}"
+  dcid: "1joy{0padding:3}"
+
+IENF:
+  cid: "1ienf00{0padding:3}"
+  dcid: "1ienf{0padding:3}"
+
+IESP:
+  cid: "1iesp00{0padding:3}"
+  dcid: "1iesp{0padding:3}"
+
+MTALL:
+  cid: "1mtall00{0padding:3}"
+  dcid: "1mtall{0padding:3}"
+
+MOON:
+  cid: "1moon00{0padding:3}"
+  dcid: "1moon{0padding:3}"
+
+NHDTB:
+  cid: "1nhdtb00{0padding:3}"
+  dcid: "1nhdtb{0padding:3}"
+
+RCTD:
+  cid: "1rctd00{0padding:3}"
+  dcid: "1rctd{0padding:3}"
+
+SDHS:
+  cid: "1sdhs00{0padding:3}"
+  dcid: "1sdhs{0padding:3}"
+
+SGKI:
+  cid: "1sgki00{0padding:3}"
+  dcid: "1sgki{0padding:3}"
+
+STARS:
+  cid: "1stars00{0padding:3}{suffix}"
+  dcid: "1stars{0padding:3}{suffix}"
+  spec:
+    "685":
+      cid: "1stars00685h2"
+      dcid: "1stars685"
+
+START:
+  cid: "1start00{0padding:3}{suffix}"
+  dcid: "1start{0padding:3}{suffix}"
+
+STZY:
+  cid: "1stzy00{0padding:3}"
+  dcid: "1stzy{0padding:3}"
+
+SVFLA:
+  cid: "1svfla00{0padding:3}"
+  dcid: "1svfla{0padding:3}"
+
+SVGAL:
+  cid: "1svgal00{0padding:3}"
+  dcid: "1svgal{0padding:3}"
+
+# 24
+COD:
+  cid: "24cod00{0padding:3}"
+  dcid: "24cod{0padding:3}"
+
+VDD:
+  cid: "24vdd00{0padding:3}"
+  dcid: "24vdd{0padding:3}"
+
+KECB:
+  cid: "24kecb00{0padding:3}"
+  dcid: "24kecb{0padding:3}"
+
+PED:
+  cid: "24ped00{0padding:3}"
+  dcid: "24ped{0padding:3}"
+
+# h_237
+AMBI:
+  cid: "h_237ambi00{0padding:3}"
+  dcid: "h_237ambi{0padding:3}"
+
+CLOT:
+  cid: "h_237clot00{0padding:3}"
+  dcid: "h_237clot{0padding:3}"
+
+HDKA:
+  cid: "h_237hdka00{0padding:3}"
+  dcid: "h_237hdka{0padding:3}"
+
+NACR:
+  cid: "h_237nacr00{0padding:3}"
+  dcid: "h_237nacr{0padding:3}"
+
+# h_283
+PMFT:
+  cid: "h_283pmft00{0padding:3}"
+  dcid: "h_283pmft{0padding:3}"
+
+# h_308
+AOZ:
+  cid: "h_308aoz00{0padding:3}{suffix}"
+  dcid: "h_308aoz{0padding:3}{suffix}"
+
+# h_1089
+KTDH:
+  cid: "h_1089ktdh00{0padding:3}"
+  dcid: "h_1089ktdh{0padding:3}"
+
+# h_1100
+HZGD:
+  cid: "h_1100hzgd00{0padding:3}"
+  dcid: "h_1100hzgd{0padding:3}"
+
+# h_1711
+DOCZ:
+  cid: "h_1711docz00{0padding:3}"
+  dcid: "h_1711docz{0padding:3}"
+
+HMRK:
+  cid: "h_1711hmrk00{0padding:3}"
+  dcid: "h_1711hmrk{0padding:3}"
+
+MAAN:
+  cid: "h_1711maan00{0padding:3}"
+  dcid: "h_1711maan{0padding:3}"
+
+# h_1791
+AFTER:
+  cid: "h_1791after00{0padding:3}"
+  dcid: "h_1791after{0padding:3}"
+
+
+# h_1814
+NMSL:
+  cid: "h_1814nmsl00{0padding:3}"
+  dcid: "h_1814nmsl{0padding:3}"
+
+
+# 55
+T28:
+  cid: "55t2800{0padding:3}"
+  dcid: "55t28{0padding:3}"
+  spec:
+    "633":
+      cid: "55t028633"
+      dcid: "55t28633"
+    "650":
+      cid: "55t028650"
+      dcid: "55t28650"
+
+T38:
+  cid: "55t3800{0padding:3}"
+  dcid: "55t{0padding:3}"
+  spec:
+    "002":
+      cid: "55t038002"
+      dcid: "55t38002"
+
+# 504
+
+IBW:
+  cid: "504ibw00{0padding:3}{suffix}"
+  dcid: "504ibw{0padding:3}{suffix}"
+
+# 5433
+BTHA:
+  cid: "5433btha00{0padding:3}"
+  dcid: "5433btha{0padding:3}"
+
+SXAR:
+  cid: "5433sxar00{0padding:3}"
+  dcid: "5433sxar{0padding:3}"
+
